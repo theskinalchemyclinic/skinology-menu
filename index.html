@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skinology — Menu of Services</title>
+<meta name="description" content="Dermatology and spa services at Skinology. Doctor available everyday. Call 0933 814 2255.">
+<meta name="theme-color" content="#F0EDE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C211A" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Skinology — Menu of Services">
+<meta property="og:description" content="Dermatology and spa services. Doctor available everyday. Call 0933 814 2255.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ground:#F0EDE1;
+  --card:#F6F4EC;
+  --text:#2B3327;
+  --muted:#626B57;
+  --accent:#6B5410;
+  --hair:rgba(43,51,39,.16);
+  --rule:rgba(43,51,39,.22);
+  --chip:rgba(43,51,39,.07);
+  --shadow:rgba(43,51,39,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#1C211A;
+    --card:#232A20;
+    --text:#F0EDE1;
+    --muted:#A3AD93;
+    --accent:#D8B64A;
+    --hair:rgba(240,237,225,.14);
+    --rule:rgba(240,237,225,.22);
+    --chip:rgba(240,237,225,.08);
+    --shadow:rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#1C211A;
+  --card:#232A20;
+  --text:#F0EDE1;
+  --muted:#A3AD93;
+  --accent:#D8B64A;
+  --hair:rgba(240,237,225,.14);
+  --rule:rgba(240,237,225,.22);
+  --chip:rgba(240,237,225,.08);
+  --shadow:rgba(0,0,0,.35);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--ground);
+  color:var(--text);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  font-size:17px;
+  line-height:1.4;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+
+/* ---------- masthead ---------- */
+header.top{
+  position:sticky;top:0;z-index:30;
+  background:var(--ground);
+  border-bottom:1px solid var(--hair);
+}
+.bar{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:14px 0 12px;
+}
+.mark{
+  font-family:Fraunces,Georgia,"Times New Roman",serif;
+  font-size:30px;font-weight:600;line-height:1;letter-spacing:-.02em;
+}
+.callbtn{
+  display:inline-flex;align-items:center;gap:8px;flex-shrink:0;
+  background:var(--accent);color:var(--ground);
+  text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.01em;
+  padding:11px 16px;border-radius:999px;
+  box-shadow:0 1px 3px var(--shadow);
+}
+.callbtn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}
+.callbtn:active{transform:translateY(1px)}
+
+/* ---------- chips ---------- */
+nav.chips{
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:0 16px 12px;margin:0 auto;max-width:560px;
+  -webkit-overflow-scrolling:touch;
+}
+nav.chips::-webkit-scrollbar{display:none}
+nav.chips a{
+  flex:0 0 auto;
+  background:var(--chip);color:var(--muted);
+  text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap;
+  padding:7px 13px;border-radius:999px;
+}
+nav.chips a.on{background:var(--accent);color:var(--ground)}
+
+/* ---------- intro ---------- */
+.intro{padding:22px 0 18px}
+.intro h1{
+  margin:0 0 6px;
+  font-family:Fraunces,Georgia,"Times New Roman",serif;
+  font-size:34px;font-weight:600;line-height:1.1;letter-spacing:-.02em;
+}
+.intro p{margin:0;color:var(--muted);font-size:15px}
+.everyday{color:var(--accent);font-weight:600}
+
+/* ---------- sections ---------- */
+.group{
+  margin:26px 0 10px;
+  font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);
+}
+details{
+  background:var(--card);
+  border:1px solid var(--hair);
+  border-radius:14px;
+  margin-bottom:10px;
+  overflow:hidden;
+  scroll-margin-top:118px;
+}
+details[open]{border-color:var(--rule)}
+summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;gap:12px;
+  padding:15px 16px;
+  -webkit-tap-highlight-color:transparent;
+}
+summary::-webkit-details-marker{display:none}
+.sum-txt{flex:1 1 auto;min-width:0}
+.sum-name{
+  font-family:Fraunces,Georgia,"Times New Roman",serif;
+  font-size:21px;font-weight:600;line-height:1.2;letter-spacing:-.01em;
+  display:block;
+}
+.sum-meta{
+  display:block;margin-top:3px;
+  font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.chev{
+  flex:0 0 auto;width:11px;height:11px;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);margin-right:3px;
+  transition:transform .18s ease;
+}
+details[open] .chev{transform:rotate(-135deg)}
+
+ul.items{margin:0;padding:0 16px 6px;list-style:none;border-top:1px solid var(--hair)}
+ul.items li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+  padding:11px 0;border-bottom:1px solid var(--hair);
+}
+ul.items li:last-child{border-bottom:0}
+.nm{min-width:0}
+.nm b{font-size:17px;font-weight:600;line-height:1.25;display:block}
+.nm span{display:block;margin-top:2px;font-size:13px;color:var(--muted);line-height:1.3}
+.pr{
+  flex:0 0 auto;text-align:right;
+  font-variant-numeric:tabular-nums;
+}
+.pr b{font-size:16px;font-weight:600;color:var(--text);display:block;white-space:nowrap}
+.pr i{font-style:normal;font-size:12px;font-weight:400;color:var(--muted)}
+.pr .u{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+
+/* ---------- footer ---------- */
+footer{margin:30px 0 26px;padding-top:20px;border-top:1px solid var(--rule)}
+.consult{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  padding:13px 16px;background:var(--card);border:1px solid var(--hair);
+  border-radius:14px;margin-bottom:16px;
+}
+.consult span{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.consult b{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+.callbig{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--accent);color:var(--ground);
+  text-decoration:none;font-size:19px;font-weight:600;
+  padding:16px;border-radius:14px;font-variant-numeric:tabular-nums;
+}
+.callbig svg{width:18px;height:18px;fill:currentColor}
+.fine{margin:16px 0 0;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.5}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <span class="mark">Skinology</span>
+      <a class="callbtn" href="tel:+639338142255">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        Call
+      </a>
+    </div>
+  </div>
+  <nav class="chips" id="chips">
+    <a href="#rejuvenating">Rejuvenating</a>
+    <a href="#acne">Acne</a>
+    <a href="#scar">Scar</a>
+    <a href="#antiaging">Anti-Aging</a>
+    <a href="#weightloss">Weight Loss</a>
+    <a href="#whitening">Whitening</a>
+    <a href="#removal">Removal</a>
+    <a href="#laser">Laser</a>
+    <a href="#facebody">Face &amp; Body</a>
+    <a href="#wax">Wax &amp; Thread</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <div class="intro">
+    <h1>Menu of Services</h1>
+    <p><span class="everyday">Doctor available everyday.</span> Tap a category to see prices.</p>
+  </div>
+
+  <p class="group">Dermatology</p>
+
+  <details id="rejuvenating">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Rejuvenating Treatments</span>
+        <span class="sum-meta">8 services · ₱2,500 – ₱4,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Korean Glass Skin</b><span>LHALA Peel</span></span><span class="pr"><b>₱4,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Spanish Peel</b><span>Deep peel</span></span><span class="pr"><b>₱4,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Hydrafacial</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Oxygen Facial</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Facial Peel</b><span>Macropeel</span></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Diamond Peel</b><span>Microdermabrasion</span></span><span class="pr"><b>₱2,500</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Milk Peel</b><span>For teens and sensitive skin</span></span><span class="pr"><b>₱2,500</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Glycolic Peel</b><span>Micropeel · fruit-based extract</span></span><span class="pr"><b>₱2,500</b><span class="u">/session</span></span></li>
+    </ul>
+  </details>
+
+  <details id="acne">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Acne Treatments</span>
+        <span class="sum-meta">4 services · ₱300 – ₱4,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Carbon Laser Peel</b></span><span class="pr"><b>₱4,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Acne Control Therapy</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Acne Surgery</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Intralesional Injection</b></span><span class="pr"><b>₱300</b><span class="u">/pimple</span></span></li>
+    </ul>
+  </details>
+
+  <details id="scar">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Scar Treatments</span>
+        <span class="sum-meta">6 services · ₱1,500 – ₱10,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Fractional Laser</b></span><span class="pr"><b><i>from</i> ₱10,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Scar Away</b></span><span class="pr"><b>₱7,500</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Subcision of Acne Scar</b></span><span class="pr"><b><i>from</i> ₱5,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Microneedling</b></span><span class="pr"><b><i>from</i> ₱5,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>TCA Cross</b></span><span class="pr"><b>₱3,500</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Keloid Injection</b></span><span class="pr"><b><i>from</i> ₱1,500</b><span class="u">/session</span></span></li>
+    </ul>
+  </details>
+
+  <details id="antiaging">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Anti-Aging Treatments</span>
+        <span class="sum-meta">8 services · ₱2,500 – ₱40,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Threadlift</b></span><span class="pr"><b>₱40,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Biostimulator</b></span><span class="pr"><b>₱40,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Filler</b></span><span class="pr"><b>₱20,000</b><span class="u">/cc</span></span></li>
+      <li><span class="nm"><b>Skin Booster</b></span><span class="pr"><b>₱20,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Botox Treatment</b><span>₱30,000 package treatment</span></span><span class="pr"><b>₱10,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Fractional Laser</b></span><span class="pr"><b>₱7,500</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Cinderella Drip</b></span><span class="pr"><b>₱7,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Placenta Injection</b><span>Stem Cell Therapy</span></span><span class="pr"><b>₱2,500</b><span class="u">/vial</span></span></li>
+    </ul>
+  </details>
+
+  <details id="weightloss">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Weight Loss</span>
+        <span class="sum-meta">3 services · ₱3,000 – ₱30,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Weight Loss Treatment</b></span><span class="pr"><b>₱30,000</b><span class="u">/month</span></span></li>
+      <li><span class="nm"><b>Mesotherapy</b></span><span class="pr"><b>₱10,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Exilift Treatment</b></span><span class="pr"><b><i>from</i> ₱3,000</b><span class="u">/area</span></span></li>
+    </ul>
+  </details>
+
+  <details id="whitening">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Whitening Treatments</span>
+        <span class="sum-meta">6 services · ₱3,000 – ₱30,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Body Peeling</b></span><span class="pr"><b>₱30,000</b><span class="u">/package treatment</span></span></li>
+      <li><span class="nm"><b>Gluta Drip</b></span><span class="pr"><b>₱7,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Skin Peeling</b></span><span class="pr"><b><i>from</i> ₱5,000</b></span></li>
+      <li><span class="nm"><b>Spanish Rejuvenation</b></span><span class="pr"><b>₱5,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Picopeel</b><span>Picolaser + Skin Peel</span></span><span class="pr"><b>₱5,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Glutathione Injectable</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+    </ul>
+  </details>
+
+  <details id="removal">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Removal &amp; Excision</span>
+        <span class="sum-meta">4 services · ₱2,500 – ₱5,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Warts or Syringoma Removal</b></span><span class="pr"><b>₱5,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Mole Excision</b></span><span class="pr"><b><i>from</i> ₱5,000</b></span></li>
+      <li><span class="nm"><b>Sclerotherapy</b><span>Varicose vein removal</span></span><span class="pr"><b>₱3,000</b><span class="u">/cc</span></span></li>
+      <li><span class="nm"><b>Tattoo Removal</b></span><span class="pr"><b><i>from</i> ₱2,500</b><span class="u">/session</span></span></li>
+    </ul>
+  </details>
+
+  <details id="laser">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Laser Treatments</span>
+        <span class="sum-meta">4 services · ₱1,500 – ₱10,000</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>HIFU</b></span><span class="pr"><b>₱10,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>Picolaser</b></span><span class="pr"><b><i>from</i> ₱4,000</b><span class="u">/area</span></span></li>
+      <li><span class="nm"><b>VMax</b></span><span class="pr"><b>₱3,000</b><span class="u">/session</span></span></li>
+      <li><span class="nm"><b>Hair Removal</b></span><span class="pr"><b><i>from</i> ₱1,500</b><span class="u">/session</span></span></li>
+    </ul>
+  </details>
+
+  <p class="group">Spa</p>
+
+  <details id="facebody">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Face &amp; Body</span>
+        <span class="sum-meta">2 services · ₱800 – ₱1,250</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Back Cleaning</b></span><span class="pr"><b>₱1,250</b></span></li>
+      <li><span class="nm"><b>Signature Facial</b></span><span class="pr"><b>₱800</b></span></li>
+    </ul>
+  </details>
+
+  <details id="wax">
+    <summary>
+      <span class="sum-txt">
+        <span class="sum-name">Wax &amp; Thread</span>
+        <span class="sum-meta">4 services · ₱250 – ₱800</span>
+      </span>
+      <span class="chev"></span>
+    </summary>
+    <ul class="items">
+      <li><span class="nm"><b>Bikini / Brazilian</b></span><span class="pr"><b>₱800</b></span></li>
+      <li><span class="nm"><b>Thighs / Legs</b></span><span class="pr"><b>₱600</b></span></li>
+      <li><span class="nm"><b>Underarm</b></span><span class="pr"><b>₱300</b></span></li>
+      <li><span class="nm"><b>Eyebrow / Upper Lip</b></span><span class="pr"><b>₱250</b></span></li>
+    </ul>
+  </details>
+
+  <footer>
+    <div class="consult">
+      <span>Consultation</span>
+      <b>₱1,500</b>
+    </div>
+    <a class="callbig" href="tel:+639338142255">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      0933 814 2255
+    </a>
+    <p class="fine">Prices subject to change without prior notice.<br>Doctor available everyday.</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+  var rail  = document.getElementById('chips');
+
+  function setActive(a){
+    chips.forEach(function(c){ c.classList.toggle('on', c === a); });
+    if (a) {
+      var r = a.getBoundingClientRect(), p = rail.getBoundingClientRect();
+      if (r.left < p.left + 8 || r.right > p.right - 8) {
+        rail.scrollTo({ left: rail.scrollLeft + (r.left - p.left) - 16, behavior: 'smooth' });
+      }
+    }
+  }
+
+  chips.forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var d  = document.getElementById(id);
+      if (!d) return;
+      e.preventDefault();
+      d.open = true;
+      setActive(a);
+      // let the panel finish opening before measuring the scroll target
+      requestAnimationFrame(function(){
+        d.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      if (history.replaceState) history.replaceState(null, '', '#' + id);
+    });
+  });
+
+  // highlight whichever section is nearest the top of the viewport
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          var a = chips.filter(function(c){ return c.getAttribute('href') === '#' + en.target.id; })[0];
+          if (a) setActive(a);
+        }
+      });
+    }, { rootMargin: '-118px 0px -70% 0px', threshold: 0 });
+    document.querySelectorAll('details').forEach(function(d){ io.observe(d); });
+  }
+
+  // deep link: /#antiaging opens that category
+  if (location.hash) {
+    var d = document.getElementById(location.hash.slice(1));
+    if (d && d.tagName === 'DETAILS') {
+      d.open = true;
+      setActive(chips.filter(function(c){ return c.getAttribute('href') === location.hash; })[0]);
+    }
+  }
+})();
+</script>
+</body>
+</html>
